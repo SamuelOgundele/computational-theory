@@ -104,11 +104,11 @@ pip install numpy ipykernel jupyterlab pandas
 
 **Run everything from the top.** Click **Run All** at the top of the notebook. The cells must run in order, because later cells use functions and values made in earlier ones. For example, Problem 3 uses the `primes` function and the NumPy import from earlier cells. If you open the notebook and run a cell in the middle on its own, you may see a `NameError`. Running all the cells from the top fixes this.
 
-**Problem 1 asks you to type something.** One cell in Problem 1 uses `input()` to ask for a message. When it runs, a text box appears at the top of VS Code (or below the cell in Jupyter Lab). Type any message and press Enter, and the notebook will continue.
+**Problem 1 asks you to type something.** Cell 8 in uses `input()` to ask for a message. When it runs, a text box appears. Type any message and press Enter, and the notebook will continue.
 
 **How it's laid out:**
 
-- The notebook is split into **Problems 1–3**, each starting with a heading and the task it answers.
+- The notebook is split into **Problems 1–6**, each starting with a heading and the task it answers.
 - Inside each problem, a **Markdown cell** explains the idea in plain language, and the **code cell** below it does the work. The **output** under the code shows the result.
 - **Problem 2** has one section per function: what it does, the code, and an example result printed in binary.
 - **Problem 3** is split into **Parts 1–6**, matching the six steps in the task. Each code cell starts with the lines that create the values it uses, so you can see where every number comes from.
