@@ -65,7 +65,7 @@ If you don't want to use Git, you can also click **Code → Download ZIP** on th
 
 ### 2. Create a Python environment
 
-An "environment" is a separate space with its own Python and packages, so this project doesn't interfere with anything else on your computer. Create one called `sha256` with Python 3.14, then switch to it:
+An "environment" is a separate space with its own Python and packages, so this project doesn't interfere with anything else on your computer. Create one called `assessment` with Python 3.14, then switch to it:
 
 ```bash
 conda create -n assessment python=3.14
