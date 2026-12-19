@@ -1,32 +1,6 @@
-# Interactive Python shell.
-ipython==9.17.1
 # Jupyter notebook/lab support.
 ipykernel==7.4.0
 # Jupyter lab.
 jupyterlab==4.6.4
-# Jupyter notebook
-notebook==7.6.3
 # Numerical arrays.
 numpy==2.5.4
-# Data Frames.
-pandas==3.0.6
-# Scientific computing.
-scipy==1.18.1
-# Statistical modeling.
-statsmodels==0.15.0
-# Download financial market data.
-yfinance==1.7.0
-# Plotting.
-matplotlib==3.11.2
-# Statistical data visualization.
-seaborn==0.13.2
-# Quantum computing.
-# qiskit[visualization]
-# Quantum simulators.
-# qiskit-aer
-# Machine learning.
-scikit-learn==1.9.1
-# Symbolic mathematics.
-sympy==1.14.0
-# Testing.
-pytest==9.1.1
